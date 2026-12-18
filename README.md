@@ -12,7 +12,7 @@ Entry for make.fun bounty: https://make.fun/bounty/u-nenkmaulana98-ops-one-line-
 python3 main.py
 ```
 
-Writes the one-line confession to `/output/entry.txt`.
+Writes the one-line confession to `/output/entry.txt`. One line, deadpan.
 
 ---
 
